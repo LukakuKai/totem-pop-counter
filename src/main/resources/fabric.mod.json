@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "totempopcounter",
+  "version": "${version}",
+  "name": "Totem Pop Counter",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.totempop.TotemPopCounter"] },
+  "mixins": ["totempopcounter.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
